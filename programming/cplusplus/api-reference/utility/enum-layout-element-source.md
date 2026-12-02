@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: LayoutElementSource - Dynamsoft Utility Enumerations
+title: LayoutElementSource - Dynamsoft Utility C++ Enumerations
 description: Reference for the LayoutElementSource enumeration in Dynamsoft Utility C++ Edition, indicating the origin of an element in layout analysis results.
 keywords: LayoutElementSource, layout element, inferred, input
 needGenerateH3Content: true

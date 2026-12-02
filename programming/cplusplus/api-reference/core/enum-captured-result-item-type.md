@@ -25,7 +25,7 @@ typedef enum CapturedResultItemType
    CRIT_TEXT_LINE = 4,
    /** The type of the CapturedResultItem is "detected quad". */
    CRIT_DETECTED_QUAD = 8,
-   /** The type of the CapturedResultItem is "normalized image". */
+   /** The type of the CapturedResultItem is "deskewed image". */
    CRIT_DESKEWED_IMAGE = 16,
    /** The type of the CapturedResultItem is "parsed result". */
    CRIT_PARSED_RESULT = 32,

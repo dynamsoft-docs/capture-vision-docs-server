@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: FilterType Enum – Dynamsoft Capture Vision C++ Utility API
+title: FilterType - Dynamsoft Utility C++ Enumerations
 description: Reference for the FilterType enumeration in Dynamsoft Utility C++ Edition, specifying the image filter type applied during image processing operations.
 keywords: image filter
 codeAutoHeight: true
