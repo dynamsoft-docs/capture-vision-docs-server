@@ -1,6 +1,6 @@
 ---
 layout: default-layout
-title: LayoutPattern - Dynamsoft Utility Enumerations
+title: LayoutPattern - Dynamsoft Utility C++ Enumerations
 description: Reference for the LayoutPattern enumeration in Dynamsoft Utility C++ Edition, defining strategies for organizing quadrilaterals in layout analysis.
 keywords: LayoutPattern, layout, lines, matrix
 needGenerateH3Content: true
