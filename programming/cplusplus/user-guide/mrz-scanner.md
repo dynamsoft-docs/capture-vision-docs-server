@@ -148,7 +148,7 @@ Open the `MRZScanner.cpp` file and add the following code inside the `Main` meth
 int errorcode = 0;
 char error[512];
 errorcode = CLicenseManager::InitLicense("DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9", error, 512);
-if (errorcode != ErrorCode::EC_OK && errorcode != ErrorCode::EC_LICENSE_CACHE_USED)
+if (errorcode != ErrorCode::EC_OK && errorcode != ErrorCode::EC_LICENSE_WARNING)
 {
     cout << "License initialization failed: ErrorCode: " << errorcode << ", ErrorString: " << error << endl;
 }

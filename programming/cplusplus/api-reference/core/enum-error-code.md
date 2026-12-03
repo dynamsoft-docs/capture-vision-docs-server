@@ -86,7 +86,7 @@ typedef enum ErrorCode
     EC_STAGE_TYPE_INVALID = -10059,
     /** The image orientation is invalid. */
     EC_IMAGE_ORIENTATION_INVALID = -10060,
-    /** Complex tempalte can't be converted to simplified settings. */
+    /** Complex template can't be converted to simplified settings. */
     EC_CONVERT_COMPLEX_TEMPLATE_ERROR = -10061,
     /** Reject function call while capturing in progress.*/
     EC_CALL_REJECTED_WHEN_CAPTURING = -10062,
@@ -107,10 +107,10 @@ typedef enum ErrorCode
     /**The file path does not exist but cannot be created, or cannot be created for any other reason.*/
     EC_CREATE_FILE_FAILED = -10068,
     /**The input ImageData object contains invalid parameter(s).*/
-    EC_IMGAE_DATA_INVALID = -10069,
-    /**The size of the input image do not meet the requirements.*/
+    EC_IMAGE_DATA_INVALID = -10069,
+    /**The size of the input image does not meet the requirements.*/
     EC_IMAGE_SIZE_NOT_MATCH = -10070,
-    /**The pixel format of the input image do not meet the requirements.*/
+    /**The pixel format of the input image does not meet the requirements.*/
     EC_IMAGE_PIXEL_FORMAT_NOT_MATCH = -10071,
     /**The section level result is irreplaceable.*/
     EC_SECTION_LEVEL_RESULT_IRREPLACEABLE = -10072,
@@ -120,7 +120,7 @@ typedef enum ErrorCode
     EC_RESULT_TYPE_MISMATCH_IRREPLACEABLE = -10074,
     /**Failed to load the PDF library.*/
     EC_PDF_LIBRARY_LOAD_FAILED = -10075,
-    /**The license is initialized successfully but detected invalid content in your key.*/
+    /** License initialized with warnings. The SDK can continue running, but some capabilities may be limited. */
     EC_LICENSE_WARNING = -10076,
     /*One or more unsupported JSON keys were encountered and ignored from the template.*/
     EC_UNSUPPORTED_JSON_KEY_WARNING = -10077,
@@ -137,8 +137,6 @@ typedef enum ErrorCode
     /** -20000~-29999: DLS license error code. */
     /** No license. */
     EC_NO_LICENSE = -20000,
-    /** The Handshake Code is invalid. */
-    EC_HANDSHAKE_CODE_INVALID = -20001,
     /** Failed to read or write license buffer. */
     EC_LICENSE_BUFFER_FAILED = -20002,
     /** Failed to synchronize license info with license server. */
@@ -153,28 +151,18 @@ typedef enum ErrorCode
     EC_TRIAL_LICENSE = -20010,
     /** The license is not valid for current version */
     EC_LICENSE_VERSION_NOT_MATCH = -20011,
-    /**Online license validation failed due to network issues. Using cached license information for validation*/
-    EC_LICENSE_CACHE_USED = -20012,
     /*License authentication failed: quota exceeded.*/
     EC_LICENSE_AUTH_QUOTA_EXCEEDED = -20013,
     /**License restriction: the number of results has exceeded the allowed limit.*/
     EC_LICENSE_RESULTS_LIMIT_EXCEEDED = -20014,
-    /** Failed to reach License Server. */
-    EC_FAILED_TO_REACH_DLS = -20200,
     /** -30000~-39999: DBR error code. */
     /** The barcode format is invalid. */
     EC_BARCODE_FORMAT_INVALID = -30009,
     /** The custom module size is invalid. */
     EC_CUSTOM_MODULESIZE_INVALID = -30025,
-    /** The frame decoding thread already exists. */
-    EC_FRAME_DECODING_THREAD_EXISTS = -30049,
-    /** Failed to stop the frame decoding thread. */
-    EC_STOP_DECODING_THREAD_FAILED = -30050,
     /**[Barcode Reader] No license found.*/
     EC_BARCODE_READER_LICENSE_NOT_FOUND = -30063,
     /** -40000~-49999: DLR error code */
-    /** Character Model file is not found. */
-    EC_CHARACTER_MODEL_FILE_NOT_FOUND = -40100,
     /**There is a conflict in the layout of TextLineGroup. */
     EC_TEXT_LINE_GROUP_LAYOUT_CONFLICT = -40101,
     /**There is a conflict in the regex of TextLineGroup. */
@@ -182,18 +170,12 @@ typedef enum ErrorCode
     /**[Label Recognizer] No license found.*/
     EC_LABEL_RECOGNIZER_LICENSE_NOT_FOUND = -40103,
     /** -50000~-59999: DDN error code. */
-    /**No content has been detected. */
-    EC_CONTENT_NOT_FOUND = -50056,
     /*The quadrilateral is invalid. */
     EC_QUADRILATERAL_INVALID = -50057,
     /*[Document Normalizer] No license found.*/
     EC_DOCUMENT_NORMALIZER_LICENSE_NOT_FOUND = -50058,
     /** -60000~-69999: DCE error code. */
-    /**-60000~-69999: DCE error code*/
-    EC_CAMERA_MODULE_NOT_EXIST = -60003;
-    EC_CAMERA_ID_NOT_EXIST = -60006;
-    EC_NO_SENSOR = -60045;
-    /**-70000~-79999: Panorama error code. */
+    /** -70000~-79999: Panorama error code. */
     /** -80000~-89999: Reserved error code. */
     /**-90000~-99999: DCP error code. */
     /** The resource path is not exist. */
