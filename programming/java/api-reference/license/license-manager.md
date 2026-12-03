@@ -165,8 +165,8 @@ try {
     char[] deviceUUID = LicenseManager.getDeviceUUID(1);
     LicenseManager.setDeviceFriendlyName("FRIENDLY-NAME");
     LicenseError licenseError = LicenseManager.initLicense("YOUR-LICENSE-KEY");
-    if (licenseError.getErrorCode() != EnumErrorCode.EC_OK && 
-        licenseError.getErrorCode() != EnumErrorCode.EC_LICENSE_CACHE_USED) {
+    if (licenseError.getErrorCode() != EnumErrorCode.EC_OK &&
+        licenseError.getErrorCode() != EnumErrorCode.EC_LICENSE_WARNING) {
         System.out.println("License initialization error: " + licenseError.getErrorString());
     } else {
         CaptureVisionRouter cvrInstance = new CaptureVisionRouter();

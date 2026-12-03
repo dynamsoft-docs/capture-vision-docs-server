@@ -169,7 +169,7 @@ LicenseManager.SetLicenseCachePath("DIRECTORY-PATH-FOR-LICENSE-CACHE");
 LicenseManager.GetDeviceUUID(1, out deviceUUID);
 LicenseManager.SetDeviceFriendlyName("FRIENDLY-NAME");
 errorCode = LicenseManager.InitLicense("YOUR-LICENSE-KEY", out errorMsg);
-if (errorCode != (int)EnumErrorCode.EC_OK && errorCode != (int)EnumErrorCode.EC_LICENSE_CACHE_USED)
+if (errorCode != (int)EnumErrorCode.EC_OK && errorCode != (int)EnumErrorCode.EC_LICENSE_WARNING)
 {
     Console.WriteLine("License initialization error: " + errorMsg);
 }

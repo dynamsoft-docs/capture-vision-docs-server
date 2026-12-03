@@ -54,7 +54,7 @@ Returns a pointer to a `CCapturedResult` object containing the captured items.
 | EC_FILE_NOT_FOUND | -10005 | The file is not found. |
 | EC_FILE_TYPE_NOT_SUPPORTED | -10006 | The file type is not supported. |
 | EC_TEMPLATE_NAME_INVALID | -10036 | The target template name is invalid. |
-| EC_MULTI_PAGES_NOT_SUPPORTED | -10066 | The api does not support multi-page files. Please use FileFetcher instead. |
+| EC_MULTI_PAGES_NOT_SUPPORTED | -10066 | The api does not support multi-page files. Please use [CFileFetcher]({{ site.dcvb_cpp_api }}utility/file-fetcher.html) or [CaptureMultiPages](#capturemultipages) instead. |
 
 **Code Snippet**
 
@@ -62,7 +62,7 @@ Returns a pointer to a `CCapturedResult` object containing the captured items.
 int errorCode = 0;
 char szErrorMsg[256];
 errorCode = CLicenseManager::InitLicense("YOUR-LICENSE-KEY", szErrorMsg, 256);
-if (errorCode != ErrorCode::EC_OK && errorCode != ErrorCode::EC_LICENSE_CACHE_USED)
+if (errorCode != ErrorCode::EC_OK && errorCode != ErrorCode::EC_LICENSE_WARNING)
 {
     cout << "License initialization failed: ErrorCode: " << errorCode << ", ErrorString: " << szErrorMsg << endl;
 }
@@ -127,7 +127,7 @@ Returns a pointer to a `CCapturedResultArray` object containing the captured ite
 int errorCode = 0;
 char szErrorMsg[256];
 errorCode = CLicenseManager::InitLicense("YOUR-LICENSE-KEY", szErrorMsg, 256);
-if (errorCode != ErrorCode::EC_OK && errorCode != ErrorCode::EC_LICENSE_CACHE_USED)
+if (errorCode != ErrorCode::EC_OK && errorCode != ErrorCode::EC_LICENSE_WARNING)
 {
     cout << "License initialization failed: ErrorCode: " << errorCode << ", ErrorString: " << szErrorMsg << endl;
 }

@@ -173,7 +173,7 @@ LicenseManager.set_license_cache_path("DIRECTORY-PATH-FOR-LICENSE-CACHE")
 device_uuid = LicenseManager.get_device_uuid(1)
 LicenseManager.set_device_friendly_name("FRIENDLY-NAME")
 error_code, error_msg = LicenseManager.init_license("YOUR-LICENSE-KEY")
-if error_code != EnumErrorCode.EC_OK.value and error_code != EnumErrorCode.EC_LICENSE_CACHE_USED.value:
+if error_code != EnumErrorCode.EC_OK.value and error_code != EnumErrorCode.EC_LICENSE_WARNING.value:
     print("License initialization error: " + error_msg)
 else:
     cvr_instance = CaptureVisionRouter()
