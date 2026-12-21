@@ -16,7 +16,7 @@ Dynamsoft Capture Vision server-side SDKs enable barcode reading, label recognit
 
 | Edition | Description |
 |:--------|:------------|
-| [C++ Edition](programming/cplusplus/) | For C++ applications on Windows and Linux. |
-| [.NET Edition](programming/dotnet/) | For .NET applications using C# or VB.NET. |
-| [Java Edition](programming/java/) | For Java applications on any platform with JVM support. |
-| [Python Edition](programming/python/) | For Python applications and scripts. |
+| [C++ Edition]({{ site.dcvb_cpp }}) | For C++ applications on Windows and Linux. |
+| [.NET Edition]({{ site.dcvb_dotnet }}) | For .NET applications using C# or VB.NET. |
+| [Java Edition]({{ site.dcvb_java }}) | For Java applications on any platform with JVM support. |
+| [Python Edition]({{ site.dcvb_python }}) | For Python applications and scripts. |
