@@ -39,6 +39,28 @@ This documentation covers Dynamsoft Barcode Reader SDK v11.x. It defines the Wor
 - Web Editions: https://www.dynamsoft.com/capture-vision/docs/web/llms.txt
 - Mobile Editions: https://www.dynamsoft.com/capture-vision/docs/mobile/llms.txt
 
+## Other Module API Pages
+
+The API pages of these modules are on other documentation sites, so the Pages section does not list them. These links open the main API pages of each edition.
+
+**Document Normalizer:**
+- Python: [ProcessedDocumentResult](https://www.dynamsoft.com/document-normalizer/docs/server/programming/python/api-reference/processed-document-result.md), [SimplifiedDocumentNormalizerSettings](https://www.dynamsoft.com/document-normalizer/docs/server/programming/python/api-reference/simplified-document-normalizer-settings.md)
+- Java: [ProcessedDocumentResult](https://www.dynamsoft.com/document-normalizer/docs/server/programming/java/api-reference/processed-document-result.md), [SimplifiedDocumentNormalizerSettings](https://www.dynamsoft.com/document-normalizer/docs/server/programming/java/api-reference/simplified-document-normalizer-settings.md)
+- .NET: [ProcessedDocumentResult](https://www.dynamsoft.com/document-normalizer/docs/server/programming/dotnet/api-reference/processed-document-result.md), [SimplifiedDocumentNormalizerSettings](https://www.dynamsoft.com/document-normalizer/docs/server/programming/dotnet/api-reference/simplified-document-normalizer-settings.md)
+- C++: [CProcessedDocumentResult](https://www.dynamsoft.com/document-normalizer/docs/server/programming/cplusplus/api-reference/processed-document-result.md), [SimplifiedDocumentNormalizerSettings](https://www.dynamsoft.com/document-normalizer/docs/server/programming/cplusplus/api-reference/simplified-document-normalizer-settings.md)
+
+**Label Recognizer:**
+- Python: [RecognizedTextLinesResult](https://www.dynamsoft.com/label-recognition/docs/server/programming/python/api-reference/recognized-text-lines-result.md), [SimplifiedLabelRecognizerSettings](https://www.dynamsoft.com/label-recognition/docs/server/programming/python/api-reference/simplified-label-recognizer-settings.md)
+- Java: [RecognizedTextLinesResult](https://www.dynamsoft.com/label-recognition/docs/server/programming/java/api-reference/recognized-text-lines-result.md), [SimplifiedLabelRecognizerSettings](https://www.dynamsoft.com/label-recognition/docs/server/programming/java/api-reference/simplified-label-recognizer-settings.md)
+- .NET: [RecognizedTextLinesResult](https://www.dynamsoft.com/label-recognition/docs/server/programming/dotnet/api-reference/recognized-text-lines-result.md), [SimplifiedLabelRecognizerSettings](https://www.dynamsoft.com/label-recognition/docs/server/programming/dotnet/api-reference/simplified-label-recognizer-settings.md)
+- C++: [CRecognizedTextLinesResult](https://www.dynamsoft.com/label-recognition/docs/server/programming/cplusplus/api-reference/recognized-text-lines-result.md), [SimplifiedLabelRecognizerSettings](https://www.dynamsoft.com/label-recognition/docs/server/programming/cplusplus/api-reference/simplified-label-recognizer-settings.md)
+
+**Code Parser:**
+- Python: [ParsedResult](https://www.dynamsoft.com/code-parser/docs/server/programming/python/api-reference/parsed-result.md), [ParsedResultItem](https://www.dynamsoft.com/code-parser/docs/server/programming/python/api-reference/parsed-result-item.md)
+- Java: [CodeParser](https://www.dynamsoft.com/code-parser/docs/server/programming/java/api-reference/code-parser.md), [ParsedResult](https://www.dynamsoft.com/code-parser/docs/server/programming/java/api-reference/parsed-result.md), [ParsedResultItem](https://www.dynamsoft.com/code-parser/docs/server/programming/java/api-reference/parsed-result-item.md)
+- .NET: [ParsedResult](https://www.dynamsoft.com/code-parser/docs/server/programming/dotnet/api-reference/parsed-result.md), [ParsedResultItem](https://www.dynamsoft.com/code-parser/docs/server/programming/dotnet/api-reference/parsed-result-item.md)
+- C++: [CCodeParser](https://www.dynamsoft.com/code-parser/docs/server/programming/cplusplus/api-reference/code-parser.md), [CParsedResult](https://www.dynamsoft.com/code-parser/docs/server/programming/cplusplus/api-reference/parsed-result.md), [CParsedResultItem](https://www.dynamsoft.com/code-parser/docs/server/programming/cplusplus/api-reference/parsed-result-item.md)
+
 ## Pages
 
 {% for article in site.pages %}{% if article.title %}- [{{article.title}}](https://www.dynamsoft.com{{ article.url | relative_url | replace: '.html', '.md' }}): {{ article.description }}{% endif %}
