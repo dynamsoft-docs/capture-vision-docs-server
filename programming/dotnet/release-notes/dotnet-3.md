@@ -407,6 +407,24 @@ This release focuses on practical performance gains for production environments 
   - Added support for capturing data from multi-page files, including PDF and TIFF formats.
   - Implemented conversion functionality between `ImageData` and image files, including both on-disk and in-memory files.
 
+### Changed
+
+#### Document Result Names
+
+The document results and the `ImageManager` class have new names in v3.x. Replace the v2.x names in your code as follows:
+
+| v2.x | v3.x |
+|------|------|
+| `GetDetectedQuadsResult()` and `GetNormalizedImagesResult()` of `CapturedResult` | [`GetProcessedDocumentResult()`]({{ site.dcvb_dotnet_api }}capture-vision-router/auxiliary-classes/captured-result.html#getprocesseddocumentresult) |
+| `DetectedQuadsResult` and `NormalizedImagesResult` | [`ProcessedDocumentResult`]({{ site.ddn_dotnet_api }}processed-document-result.html) |
+| `GetItems()` of `DetectedQuadsResult` | [`GetDetectedQuadResultItems()`]({{ site.ddn_dotnet_api }}processed-document-result.html#getdetectedquadresultitems) |
+| `GetItems()` of `NormalizedImagesResult` | [`GetDeskewedImageResultItems()`]({{ site.ddn_dotnet_api }}processed-document-result.html#getdeskewedimageresultitems) or [`GetEnhancedImageResultItems()`]({{ site.ddn_dotnet_api }}processed-document-result.html#getenhancedimageresultitems) |
+| `NormalizedImageResultItem` | [`DeskewedImageResultItem`]({{ site.ddn_dotnet_api }}deskewed-image-result-item.html) or [`EnhancedImageResultItem`]({{ site.ddn_dotnet_api }}enhanced-image-result-item.html) |
+| `GetLocation()` of `NormalizedImageResultItem` | [`GetSourceDeskewQuad()`]({{ site.ddn_dotnet_api }}deskewed-image-result-item.html#getsourcedeskewquad) of `DeskewedImageResultItem` |
+| `OnDetectedQuadsReceived()` and `OnNormalizedImagesReceived()` of `CapturedResultReceiver` and `CapturedResultFilter` | [`OnProcessedDocumentResultReceived()`]({{ site.dcvb_dotnet_api }}capture-vision-router/auxiliary-classes/captured-result-receiver.html#onprocesseddocumentresultreceived) |
+| `CRIT_NORMALIZED_IMAGE` | [`CRIT_DESKEWED_IMAGE` or `CRIT_ENHANCED_IMAGE`]({{ site.dcvb_dotnet_api }}core/enum-captured-result-item-type.html) |
+| `SaveToFile()` of `ImageManager` | [`SaveToFile()`]({{ site.dcvb_dotnet_api }}utility/image-io.html#savetofile) of `ImageIO` |
+
 
 
 

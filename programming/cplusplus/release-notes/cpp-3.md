@@ -420,3 +420,24 @@ This release focuses on practical performance gains for production environments 
   - Unified template-loading logic to reduce I/O overhead.
   - Added support for capturing data from multi-page files, including PDF and TIFF formats.
   - Implemented conversion functionality between `CImageData` and image files, including both on-disk and in-memory files.
+
+### Changed
+
+#### Document Result Names
+
+The document results and the `CImageManager` class have new names in v3.x. Replace the v2.x names in your code as follows:
+
+| v2.x | v3.x |
+|------|------|
+| `GetDetectedQuadsResult()` and `GetNormalizedImagesResult()` of `CCapturedResult` | [`GetProcessedDocumentResult()`]({{ site.dcvb_cpp_api }}capture-vision-router/auxiliary-classes/captured-result.html#getprocesseddocumentresult) |
+| `CDetectedQuadsResult` and `CNormalizedImagesResult` | [`CProcessedDocumentResult`]({{ site.ddn_cpp_api }}processed-document-result.html) |
+| `GetItemsCount()` of `CDetectedQuadsResult` | [`GetDetectedQuadResultItemsCount()`]({{ site.ddn_cpp_api }}processed-document-result.html#getdetectedquadresultitemscount) |
+| `GetItemsCount()` of `CNormalizedImagesResult` | [`GetDeskewedImageResultItemsCount()`]({{ site.ddn_cpp_api }}processed-document-result.html#getdeskewedimageresultitemscount) or [`GetEnhancedImageResultItemsCount()`]({{ site.ddn_cpp_api }}processed-document-result.html#getenhancedimageresultitemscount) |
+| `GetItem()` of `CDetectedQuadsResult` | [`GetDetectedQuadResultItem()`]({{ site.ddn_cpp_api }}processed-document-result.html#getdetectedquadresultitem) |
+| `GetItem()` of `CNormalizedImagesResult` | [`GetDeskewedImageResultItem()`]({{ site.ddn_cpp_api }}processed-document-result.html#getdeskewedimageresultitem) or [`GetEnhancedImageResultItem()`]({{ site.ddn_cpp_api }}processed-document-result.html#getenhancedimageresultitem) |
+| `CNormalizedImageResultItem` | [`CDeskewedImageResultItem`]({{ site.ddn_cpp_api }}deskewed-image-result-item.html) or [`CEnhancedImageResultItem`]({{ site.ddn_cpp_api }}enhanced-image-result-item.html) |
+| `GetLocation()` of `CNormalizedImageResultItem` | [`GetSourceDeskewQuad()`]({{ site.ddn_cpp_api }}deskewed-image-result-item.html#getsourcedeskewquad) of `CDeskewedImageResultItem` |
+| `OnDetectedQuadsReceived()` and `OnNormalizedImagesReceived()` of `CCapturedResultReceiver` and `CCapturedResultFilter` | [`OnProcessedDocumentResultReceived()`]({{ site.dcvb_cpp_api }}capture-vision-router/auxiliary-classes/captured-result-receiver.html#onprocesseddocumentresultreceived) |
+| `CRIT_NORMALIZED_IMAGE` | [`CRIT_DESKEWED_IMAGE` or `CRIT_ENHANCED_IMAGE`]({{ site.dcvb_cpp_api }}core/enum-captured-result-item-type.html) |
+| `SaveToFile()` of `CImageManager` | [`SaveToFile()`]({{ site.dcvb_cpp_api }}utility/image-io.html#savetofile) of `CImageIO` |
+| `DrawOnImage()` of `CImageManager` | [`DrawOnImage()`]({{ site.dcvb_cpp_api }}utility/image-drawer.html#drawonimage) of `CImageDrawer` |
