@@ -67,6 +67,8 @@ ddn_python_api: /document-normalizer/docs/server/programming/python/api-referenc
 dcp_python_api: /code-parser/docs/server/programming/python/api-reference/
 dcvb_python_release_notes: /capture-vision/docs/server/programming/python/release-notes/
 
+dcvb_nodejs: /capture-vision/docs/server/programming/nodejs/
+
 dcvb_js: /capture-vision/docs/web/programming/javascript/
 dcvb_android: /capture-vision/docs/mobile/programming/android/
 dcvb_ios: /capture-vision/docs/mobile/programming/ios/
@@ -127,6 +129,13 @@ defaults:
       edition: "desktop"
       docRootName: "Capture Vision Java Edition" 
       docHomePage: "/capture-vision/docs/server/programming/java/"
+  - scope:
+      path: "programming/nodejs"
+    values:
+      category: "original-repo"
+      edition: "desktop"
+      docRootName: "Capture Vision Node.js Edition"
+      docHomePage: "/capture-vision/docs/server/programming/nodejs/"
   - scope:
       path: ""
     values:
