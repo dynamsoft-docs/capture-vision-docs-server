@@ -86,18 +86,18 @@ result = cvr_instance.capture("[PATH-TO-THE-IMAGE-FILE]", EnumPresetTemplate.PT_
 ```python
 if result.get_error_code() != EnumErrorCode.EC_OK:
     print("Error:", result.get_error_code(), result.get_error_string())
-normalized_images_result = result.get_normalized_images_result()
-if normalized_images_result is None or len(normalized_images_result.get_items()) == 0:
+processed_document_result = result.get_processed_document_result()
+if processed_document_result is None or len(processed_document_result.get_enhanced_image_result_items()) == 0:
     print("No document detected.")
 else:
-    items = normalized_images_result.get_items()
+    items = processed_document_result.get_enhanced_image_result_items()
     print("Normalized", len(items), "documents.")
-    for index,item in enumerate(normalized_images_result.get_items()):
+    for index,item in enumerate(items):
         out_path = "normalizedResult_" + str(index) + ".png"
-        image_manager = ImageManager()
+        image_io = ImageIO()
         image = item.get_image_data()
         if image != None:
-            errorCode, errorMsg = image_manager.save_to_file(image, out_path)
+            errorCode, errorMsg = image_io.save_to_file(image, out_path)
             if errorCode == 0:
                 print("Document " + str(index) + " file: " + out_path)
 ```
