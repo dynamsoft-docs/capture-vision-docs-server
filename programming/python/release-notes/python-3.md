@@ -426,3 +426,22 @@ This release focuses on practical performance gains for production environments 
   - Unified template-loading logic to reduce I/O overhead.
   - Added support for capturing data from multi-page files, including PDF and TIFF formats.
   - Implemented conversion functionality between `ImageData` and image files, including both on-disk and in-memory files.
+
+### Changed
+
+#### Document Result Names
+
+The document results and the `ImageManager` class have new names in v3.x. Replace the v2.x names in your code as follows:
+
+| v2.x | v3.x |
+|------|------|
+| `get_detected_quads_result()` and `get_normalized_images_result()` of `CapturedResult` | [`get_processed_document_result()`]({{ site.dcvb_python_api }}capture-vision-router/auxiliary-classes/captured-result.html#get_processed_document_result) |
+| `DetectedQuadsResult` and `NormalizedImagesResult` | [`ProcessedDocumentResult`]({{ site.ddn_python_api }}processed-document-result.html) |
+| `get_items()` of `DetectedQuadsResult` | [`get_detected_quad_result_items()`]({{ site.ddn_python_api }}processed-document-result.html#get_detected_quad_result_items) |
+| `get_items()` of `NormalizedImagesResult` | [`get_deskewed_image_result_items()`]({{ site.ddn_python_api }}processed-document-result.html#get_deskewed_image_result_items) or [`get_enhanced_image_result_items()`]({{ site.ddn_python_api }}processed-document-result.html#get_enhanced_image_result_items) |
+| `NormalizedImageResultItem` | [`DeskewedImageResultItem`]({{ site.ddn_python_api }}deskewed-image-result-item.html) or [`EnhancedImageResultItem`]({{ site.ddn_python_api }}enhanced-image-result-item.html) |
+| `get_location()` of `NormalizedImageResultItem` | [`get_source_deskew_quad()`]({{ site.ddn_python_api }}deskewed-image-result-item.html#get_source_deskew_quad) of `DeskewedImageResultItem` |
+| `on_detected_quads_received()` and `on_normalized_images_received()` of `CapturedResultReceiver` and `CapturedResultFilter` | [`on_processed_document_result_received()`]({{ site.dcvb_python_api }}capture-vision-router/auxiliary-classes/captured-result-receiver.html#on_processed_document_result_received) |
+| `CRIT_NORMALIZED_IMAGE` | [`CRIT_DESKEWED_IMAGE` or `CRIT_ENHANCED_IMAGE`]({{ site.dcvb_python_api }}core/enum-captured-result-item-type.html) |
+| `save_to_file()` of `ImageManager` | [`save_to_file()`]({{ site.dcvb_python_api }}utility/image-io.html#save_to_file) of `ImageIO` |
+| `draw_on_image()` of `ImageManager` | [`draw_on_image()`]({{ site.dcvb_python_api }}utility/image-drawer.html#draw_on_image) of `ImageDrawer` |
